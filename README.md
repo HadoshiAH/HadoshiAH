@@ -1,16 +1,18 @@
-# Hola, soy Adrián Huaranga 👨‍💻
+# Hola, soy Adrián Huaranga
 
 **Data Science | Data Analytics | Business Intelligence**
 
-Trabajo con datos desde 2024: los extraigo, los limpio, los automatizo y los llevo a tableros que otras personas usan para decidir. De la física me quedó la costumbre de no confiar en un número hasta saber de dónde salió.
+Soy Data Analyst y Data Scientist, maestrando en Ciencia de Datos en la UNI. Trabajo en todo el ciclo de vida de los datos: desde la conexión por APIs y la transformación de datos crudos, hasta la identificación de patrones y la entrega de resultados listos para producción y para tomar decisiones de negocio.
+
+Lo que más me interesa son los modelos de **machine learning** y la aplicación de **IA generativa** para resolver problemas reales de negocio.
 
 ---
 
 ## Sobre mí
 
-- Físico de la **Universidad Nacional Mayor de San Marcos (UNMSM)**
-- Estudiante de la **Maestría en Ciencia de Datos** en la **Universidad Nacional de Ingeniería (UNI)**
-- Experiencia en **ETL, automatización, dashboards y uso de LLMs** para validar datos
+- Físico puro, especializado en **Data Science** y **Data Analytics**
+- Experiencia construyendo soluciones **end-to-end**: ETL, ELT, visualización y machine learning
+- Fuerte interés en **banca** y **consumo masivo**, con foco en soluciones escalables y robustas
 - Vivo en **Lima, Perú**
 
 ---
@@ -29,6 +31,7 @@ Trabajo con datos desde 2024: los extraigo, los limpio, los automatizo y los lle
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 ![SSIS](https://img.shields.io/badge/SSIS-5C2D91?style=for-the-badge)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
 ### Business Intelligence
 
