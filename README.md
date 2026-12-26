@@ -33,6 +33,13 @@ Lo que más me interesa son los modelos de **machine learning** y la aplicación
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
+### IA generativa
+
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![RAGAS](https://img.shields.io/badge/RAGAS-00796B?style=for-the-badge)
+
 ### Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge)
@@ -50,7 +57,14 @@ Lo que más me interesa son los modelos de **machine learning** y la aplicación
 
 ## 🛠️ Proyectos destacados
 
-🚧 En construcción. Pronto publicaré aquí los primeros.
+### [Asistente de finanzas personales con RAG](https://github.com/HadoshiAH/asistente-finanzas-rag)
+*IA generativa · Text-to-SQL · Búsqueda semántica*
+
+- **Qué hace:** responde preguntas sobre ingresos, gastos y presupuesto. Traduce cada pregunta a SQL para obtener la cifra exacta y la acompaña con una recomendación basada en documentos.
+- **Resultado:** 9 de 9 consultas correctas y 2 de 2 bloqueos correctos en una evaluación de 11 preguntas, comparada con respuestas escritas a mano.
+- **Stack:** Python, SQLite, FAISS, Hugging Face (Qwen2.5-Coder), RAGAS
+
+🚧 Pronto publicaré más proyectos.
 
 ---
 
