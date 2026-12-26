@@ -1,6 +1,6 @@
 # Hola, soy Adrián Huaranga 👨‍💻
 
-**Científico de Datos Junior | Físico | Business Intelligence**
+**Data Science | Data Analytics | Business Intelligence**
 
 Trabajo con datos desde 2024: los extraigo, los limpio, los automatizo y los llevo a tableros que otras personas usan para decidir. De la física me quedó la costumbre de no confiar en un número hasta saber de dónde salió.
 
